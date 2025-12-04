@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>School Club Information</title>
+    <style>
+        #result{
+            white-space: pre-line;
+            border: 1px solid black;
+        }
+        .row{
+            width: 650px;
+        }
+        
+
+    </style>
+</head>
+<body>
+<center>
+    <script type="py" src="main.py"></script>
+
+    <h1>School Club Information</h1>
+    <br>
+    <div class="row">
+            <div class="col-md-12">
+                <label for="Club">Select your Club</label>
+                <br>
+                <select class="form-control" id="club">  <!-- dropdown multiple choice-->
+                    <option value="?">Select Club</option>
+                    <option value="sci">Science Club</option>
+                    <option value="math">Math Club</option>
+                    <option value="socsci">Social Science Club</option>
+                    <option value="marching">Marching Band</option>
+                    <option value="bball">Basketball Varsity</option>
+                    <option value="vball">Volleyball Varsity</option>
+                </select>
+                <br>
+    <button id="button" class="form-control btn btn-warning" type="button" py-click="info">Submit</button>
+    <br>
+    <br><br>
+    <div class="form-control" id="result"> <!--info displays here-->
+    </div>
+</center>
+</body>
+</html>
